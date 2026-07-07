@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segurança Digital - Terceira Idade</title>
+    
+    <!-- 
+      ==========================================================================
+      ESTILOS CSS (Estilos completamente isolados da estrutura HTML)
+      ==========================================================================
+    -->
+    
+</head>
+<body id="body-app">
+
+    <!-- BARRA DE ACESSIBILIDADE SUPERIOR -->
+    <div class="barra-acessibilidade">
+        <div class="container barra-conteudo">
+            <span class="texto-acessibilidade">
+                ♿ ACESSIBILIDADE:
+            </span>
+            <div class="controles-acessibilidade">
+                <button onclick="changeFontSize(-2)" class="btn-acessibilidade" aria-label="Diminuir tamanho da letra">
+                    A-
+                </button>
+                <button onclick="changeFontSize(2)" class="btn-acessibilidade" aria-label="Aumentar tamanho da letra">
+                    A+
+                </button>
+                <button onclick="toggleContrast()" class="btn-acessibilidade" aria-label="Alternar alto contraste para leitura facilitada">
+                    🌓 Alternar Alto Contraste
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho" id="main-header">
+        <div class="container">
+            <h1 id="title-app">Internet Segura</h1>
+            <p>
+                Dicas simples e fáceis para navegar no telemóvel e computador com total segurança e tranquilidade.
+            </p>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+        
+        <!-- INTRODUÇÃO -->
+        <section class="intro-box">
+            <h2><span>👴👵</span> Olá! Que bom ter-te por aqui.</h2>
+            <p>
+                A tecnologia é maravilhosa para falar com a família e ver notícias. No entanto, os burlões usam mentiras para tentar enganar-nos. 
+            </p>
+            <p class="destaque">
+                Abaixo, separamos as 4 dicas mais importantes para te protegeres hoje mesmo de forma muito simples!
+            </p>
+        </section>
+
+        <!-- LISTA DE DICAS -->
+        <div class="lista-dicas">
+            
+            <!-- Dica 1: Burla do WhatsApp -->
+            <section class="cartao-dica">
+                <div class="icone-dica icone-whatsapp">💬</div>
+                <div class="conteudo-dica">
+                    <span class="categoria-tag tag-whatsapp">Burla do WhatsApp</span>
+                    <h3>Pediram dinheiro no WhatsApp? Desconfie imediatamente!</h3>
+                    <p>
+                        Se um familiar (filho, neto) enviar uma mensagem a dizer que <strong>mudou de número</strong> e logo de seguida pedir dinheiro ou o pagamento de um serviço urgente:
+                    </p>
+                    <div class="caixa-acao acao-whatsapp">
+                        <h4 class="titulo-whats">✅ O que fazer:</h4>
+                        <p><strong>Não envie MB WAY nem faça transferências imediatas.</strong> Telefone imediatamente para o número antigo ou faça uma chamada de vídeo para confirmar se é mesmo a pessoa antes de fazer qualquer transação!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dica 2: Ligações falsas -->
+            <section class="cartao-dica">
+                <div class="icone-dica icone-banco">📞</div>
+                <div class="conteudo-dica">
+                    <span class="categoria-tag tag-banco">Falso Funcionário</span>
+                    <h3>Chamadas do "Banco" a pedir códigos ou confirmações</h3>
+                    <p>
+                        Os burlões telefonam fingindo ser do seu banco, informando que a sua conta foi acedida ou que há uma compra suspeita. São extremamente educados e calmos.
+                    </p>
+                    <div class="caixa-acao acao-banco">
+                        <h4 class="titulo-banco">✅ O que fazer:</h4>
+                        <p><strong>Desligue a chamada imediatamente.</strong> O banco verdadeiro nunca telefona a pedir para transferir dinheiro, nem pede códigos de acesso ou para instalar aplicações no telemóvel.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dica 3: Links e prémios -->
+            <section class="cartao-dica">
+                <div class="icone-dica icone-premio">🎁</div>
+                <div class="conteudo-dica">
+                    <span class="categoria-tag tag-premio">Passatempos e Promoções</span>
+                    <h3>Ganhou um prémio sem participar? Cuidado!</h3>
+                    <p>
+                        Mensagens sobre sorteios, prémios acumulados ou ofertas grátis pedindo para clicar num link azul e partilhar com amigos são fraudes para roubar dados pessoais.
+                    </p>
+                    <div class="caixa-acao acao-premio">
+                        <h4 class="titulo-premio">✅ O que fazer:</h4>
+                        <p><strong>Nunca clique nesses links azuis.</strong> Apague a mensagem imediatamente. Lembre-se: quando a esmola é muita, o santo desconfia!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dica 4: Senhas -->
+            <section class="cartao-dica">
+                <div class="icone-dica icone-senha">🔑</div>
+                <div class="conteudo-dica">
+                    <span class="categoria-tag tag-senha">Palavras-passe e Segurança</span>
+                    <h3>Como criar e proteger as suas palavras-passe com segurança</h3>
+                    <p>
+                        Utilizar a sua data de nascimento ou "12345" facilita a vida a quem quer aceder ao seu telemóvel. Guardar palavras-passe escritas em conversas no telemóvel também é perigoso.
+                    </p>
+                    <div class="caixa-acao acao-senha">
+                        <h4 class="titulo-senha">✅ O que fazer:</h4>
+                        <p>Crie palavras-passe misturando o nome do seu animal favorito com números e símbolos (Exemplo: <i>Pipoca#2026</i>). Se preferir anotar, guarde num caderno físico em casa, bem escondido de curiosos.</p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- CHECKLIST INTERATIVO -->
+        <section class="secao-checklist">
+            <h3>📝 Lista de Verificação do Telemóvel Seguro</h3>
+            <p>
+                Selecione abaixo as ações que já realizou para deixar o seu telemóvel mais protegido hoje:
+            </p>
+            
+            <div class="lista-itens-checklist">
+                <label class="item-checklist">
+                    <input type="checkbox" />
+                    <span>Ativei a validação em dois passos no meu WhatsApp.</span>
+                </label>
+                <label class="item-checklist">
+                    <input type="checkbox" />
+                    <span>Coloquei um código de bloqueio no ecrã do meu telemóvel.</span>
+                </label>
+                <label class="item-checklist">
+                    <input type="checkbox" />
+                    <span>Não repito a mesma palavra-passe em todas as aplicações.</span>
+                </label>
+                <label class="item-checklist">
+                    <input type="checkbox" />
+                    <span>Sei quem contactar caso ache que caí numa burla digital.</span>
+                </label>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+        <p>A tecnologia é para todos. Navegue com confiança e segurança!</p>
+        <p>Desenvolvido com carinho para a inclusão e segurança digital de todos os idosos.</p>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DE EMERGÊNCIA -->
+    <div class="container-botao-emergencia">
+        <button onclick="openEmergencyModal()" class="btn-emergencia" aria-haspopup="dialog" aria-expanded="false" id="btn-emergency">
+            <span>🚨</span>
+            <span>BOTÃO DE EMERGÊNCIA</span>
+        </button>
+    </div>
+
+    <!-- MODAL DE EMERGÊNCIA -->
+    <div id="emergency-modal" class="modal-overlay" role="dialog" aria-labelledby="modal-title" aria-modal="true">
+        <div class="modal-conteudo">
+            
+            <div class="modal-cabecalho">
+                <span class="modal-icone">🚨</span>
+                <!-- Correcção efetuada aqui: adicionado tabindex="-1" para permitir foco programático -->
+                <h3 id="modal-title" class="modal-title" tabindex="-1">Precisa de Ajuda Urgentemente?</h3>
+                <p class="modal-subtitulo">Escolha uma das opções abaixo para efetuar uma chamada imediata de apoio ou emergência.</p>
+            </div>
+
+            <div class="modal-acoes">
+                <!-- Chamar Polícia (Número Europeu de Emergência: 112) -->
+                <a href="tel:112" class="btn-ligar-policia">
+                    <span>🚓</span>
+                    <span>LIGAR PARA A POLÍCIA (112)</span>
+                </a>
+
+                <!-- Contato Personalizável -->
+                <div class="area-contato-salvo">
+                    <p>Contacto de Emergência (Familiar):</p>
+                    <div class="formulario-contato">
+                        <input type="tel" id="input-emergency-tel" placeholder="Introduza o número de telefone" value="912 345 678" class="input-telefone" aria-label="Número do contacto de emergência pessoal" />
+                        <button onclick="saveEmergencyNumber()" class="btn-salvar">
+                            Guardar Número
+                        </button>
+                    </div>
+
+                    <a href="tel:912345678" id="btn-call-saved" class="btn-ligar-familiar">
+                        <span>📞</span>
+                        <span>LIGAR PARA FAMILIAR</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="modal-rodape">
+                <button onclick="closeEmergencyModal()" class="btn-fechar" aria-label="Fechar janela de emergência">
+                    Fechar
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- 
+      ==========================================================================
+      JAVASCRIPT (Interações e Lógica de Acessibilidade)
+      ==========================================================================
+    -->
+    <script>
+        // Controle de tamanho da fonte
+        let currentFontSize = 18; 
+        const bodyEl = document.getElementById('body-app');
+
+        bodyEl.style.fontSize = currentFontSize + 'px';
+
+        function changeFontSize(action) {
+            currentFontSize += action;
+            if (currentFontSize < 14) currentFontSize = 14;
+            if (currentFontSize > 28) currentFontSize = 28;
+            bodyEl.style.fontSize = currentFontSize + 'px';
+        }
+
+        // Liga/Desliga Alto Contraste
+        function toggleContrast() {
+            bodyEl.classList.toggle('high-contrast');
+        }
+
+        // Lógica do Modal de Emergência
+        const modal = document.getElementById('emergency-modal');
+        const btnEmergency = document.getElementById('btn-emergency');
+        const inputTel = document.getElementById('input-emergency-tel');
+        const btnCallSaved = document.getElementById('btn-call-saved');
+
+        // Carrega o número caso já esteja guardado na sessão anterior
+        window.addEventListener('load', () => {
+            const savedNum = sessionStorage.getItem('elderly_emergency_tel');
+            if (savedNum) {
+                inputTel.value = savedNum;
+                btnCallSaved.setAttribute('href', `tel:${savedNum.replace(/\D/g, '')}`);
+            }
+        });
+
+        // Guarda o número do familiar e atualiza o botão
+        function saveEmergencyNumber() {
+            const rawValue = inputTel.value.trim();
+            if (rawValue) {
+                sessionStorage.setItem('elderly_emergency_tel', rawValue);
+                btnCallSaved.setAttribute('href', `tel:${rawValue.replace(/\D/g, '')}`);
+                
+                btnCallSaved.innerHTML = "✅ Número Atualizado!";
+                btnCallSaved.style.backgroundColor = "#15803d"; 
+                
+                setTimeout(() => {
+                    btnCallSaved.innerHTML = `<span>📞</span> <span>LIGAR PARA FAMILIAR (${rawValue})</span>`;
+                    btnCallSaved.style.backgroundColor = ""; 
+                }, 2000);
+            }
+        }
+
+        function openEmergencyModal() {
+            modal.style.display = 'flex';
+            btnEmergency.setAttribute('aria-expanded', 'true');
+            document.getElementById('modal-title').focus();
+        }
+
+        function closeEmergencyModal() {
+            modal.style.display = 'none';
+            btnEmergency.setAttribute('aria-expanded', 'false');
+            btnEmergency.focus();
+        }
+
+        // Fecha clicando fora da caixa do modal
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeEmergencyModal();
+            }
+        });
+
+        // Fecha pressionando a tecla ESC
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.style.display === 'flex') {
+                closeEmergencyModal();
+            }
+        });
+    </script>
+</body>
+</html>

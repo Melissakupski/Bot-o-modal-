@@ -1,0 +1,571 @@
+
+        /* Estilos Gerais e Resets */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #334155;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.2s ease-in-out;
+            font-size: 18px; /* Fonte base aumentada para acessibilidade */
+        }
+
+        /* Layout e Containers */
+        .container {
+            width: 100%;
+            max-width: 896px;
+            margin: 0 auto;
+            padding: 0 16px;
+        }
+
+        /* Barra Superior de Acessibilidade */
+        .barra-acessibilidade {
+            background-color: #1e293b;
+            color: #ffffff;
+            padding: 12px 16px;
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .barra-conteudo {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .texto-acessibilidade {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+        }
+
+        .controles-acessibilidade {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .btn-acessibilidade {
+            background-color: #334155;
+            color: #ffffff;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .btn-acessibilidade:hover {
+            background-color: #475569;
+        }
+
+        .btn-acessibilidade:focus {
+            outline: 4px solid #f5d061;
+        }
+
+        /* Cabeçalho Principal */
+        .cabecalho {
+            background-color: #1e40af;
+            color: #ffffff;
+            padding: 32px 24px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .cabecalho h1 {
+            font-size: 36px;
+            font-weight: 900;
+            margin-bottom: 12px;
+        }
+
+        .cabecalho p {
+            font-size: 20px;
+            font-weight: 500;
+            color: #dbeafe;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        /* Secção Principal */
+        main {
+            flex-grow: 1;
+            padding: 32px 0;
+        }
+
+        /* Caixa de Introdução */
+        .intro-box {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 32px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .intro-box h2 {
+            font-size: 24px;
+            color: #1e3a8a;
+            margin-bottom: 16px;
+        }
+
+        .intro-box p {
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        .intro-box .destaque {
+            font-weight: 600;
+            color: #1e40af;
+        }
+
+        /* Cartões de Dicas */
+        .lista-dicas {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .cartao-dica {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            display: flex;
+            gap: 16px;
+        }
+
+        .icone-dica {
+            font-size: 32px;
+            padding: 16px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            width: 64px;
+            height: 64px;
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 640px) {
+            .icone-dica {
+                display: flex;
+            }
+        }
+
+        .icone-whatsapp { background-color: #dcfce7; color: #15803d; }
+        .icone-banco { background-color: #fee2e2; color: #b91c1c; }
+        .icone-premio { background-color: #fef3c7; color: #b45309; }
+        .icone-senha { background-color: #dbeafe; color: #1d4ed8; }
+
+        .conteudo-dica {
+            flex-grow: 1;
+        }
+
+        .categoria-tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            letter-spacing: 0.05em;
+        }
+
+        .tag-whatsapp { background-color: #dcfce7; color: #166534; }
+        .tag-banco { background-color: #fee2e2; color: #991b1b; }
+        .tag-premio { background-color: #fef3c7; color: #92400e; }
+        .tag-senha { background-color: #dbeafe; color: #1e40af; }
+
+        .cartao-dica h3 {
+            font-size: 20px;
+            font-weight: 900;
+            color: #0f172a;
+            margin: 8px 0 12px 0;
+        }
+
+        .cartao-dica p {
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+
+        /* Caixa de Ação Segura (Destaque Interno) */
+        .caixa-acao {
+            border-left-width: 4px;
+            border-left-style: solid;
+            padding: 16px;
+            border-radius: 0 12px 12px 0;
+        }
+
+        .acao-whatsapp { background-color: #f0fdf4; border-left-color: #22c55e; }
+        .acao-banco { background-color: #fef2f2; border-left-color: #ef4444; }
+        .acao-premio { background-color: #fffbeb; border-left-color: #f59e0b; }
+        .acao-senha { background-color: #eff6ff; border-left-color: #3b82f6; }
+
+        .caixa-acao h4 {
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+        
+        .caixa-acao .titulo-whats { color: #14532d; }
+        .caixa-acao .titulo-banco { color: #7f1d1d; }
+        .caixa-acao .titulo-premio { color: #78350f; }
+        .caixa-acao .titulo-senha { color: #1e3a8a; }
+
+        /* Checklist de Segurança */
+        .secao-checklist {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            border-radius: 16px;
+            padding: 24px;
+            margin-top: 40px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .secao-checklist h3 {
+            font-size: 24px;
+            font-weight: 900;
+            margin-bottom: 16px;
+        }
+
+        .secao-checklist p {
+            color: #dbeafe;
+            margin-bottom: 24px;
+        }
+
+        .lista-itens-checklist {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .item-checklist {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background-color: rgba(30, 64, 175, 0.5);
+            padding: 16px;
+            border-radius: 12px;
+            cursor: pointer;
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            transition: background-color 0.2s;
+            width: 100%;
+        }
+
+        .item-checklist:hover {
+            background-color: rgba(30, 64, 175, 0.8);
+        }
+
+        .item-checklist input[type="checkbox"] {
+            width: 24px;
+            height: 24px;
+            cursor: pointer;
+            accent-color: #22c55e;
+        }
+
+        .item-checklist span {
+            font-size: 16px;
+            font-weight: 500;
+            user-select: none;
+        }
+
+        /* Rodapé */
+        .rodape {
+            background-color: #e2e8f0;
+            color: #475569;
+            padding: 24px 16px;
+            text-align: center;
+            border-top: 1px solid #cbd5e1;
+            margin-top: 48px;
+        }
+
+        .rodape p:first-child {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .rodape p:last-child {
+            font-size: 12px;
+            color: #64748b;
+            margin-top: 8px;
+        }
+
+        /* Botão de Emergência Flutuante */
+        .container-botao-emergencia {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 50;
+        }
+
+        .btn-emergencia {
+            background-color: #dc2626;
+            color: #ffffff;
+            font-weight: 950;
+            padding: 16px 24px;
+            border-radius: 9999px;
+            border: 4px solid #ffffff;
+            cursor: pointer;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            transition: all 0.2s;
+            animation: balanco 2s infinite;
+        }
+
+        .btn-emergencia:hover {
+            background-color: #b91c1c;
+            transform: scale(1.05);
+        }
+
+        .btn-emergencia:focus {
+            outline: 4px solid #fca5a5;
+        }
+
+        @keyframes balanco {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Modal de Emergência */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(4px);
+            z-index: 50;
+            display: none; /* Controlado via JS */
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        /* Correcção efetuada aqui: Remoção completa do lixo de compilação */
+        .modal-conteudo {
+            background-color: #ffffff;
+            border-radius: 24px;
+            max-width: 512px;
+            width: 100%;
+            padding: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+            border: 4px solid #dc2626;
+            animation: abrirModal 0.2s ease-out;
+        }
+
+        @keyframes abrirModal {
+            from { transform: scale(0.95); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .modal-cabecalho {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .modal-icone {
+            font-size: 48px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .modal-titulo {
+            font-size: 24px;
+            font-weight: 900;
+            color: #991b1b;
+            outline: none; /* Remove a borda padrão ao focar via JS */
+        }
+
+        .modal-subtitulo {
+            font-size: 16px;
+            color: #475569;
+            margin-top: 8px;
+        }
+
+        .modal-acoes {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .btn-ligar-policia {
+            background-color: #dc2626;
+            color: #ffffff;
+            padding: 20px;
+            border-radius: 16px;
+            font-weight: bold;
+            font-size: 18px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: background-color 0.2s;
+        }
+
+        .btn-ligar-policia:hover {
+            background-color: #b91c1c;
+        }
+
+        .area-contato-salvo {
+            background-color: #f1f5f9;
+            padding: 16px;
+            border-radius: 16px;
+            border: 1px solid #cbd5e1;
+        }
+
+        .area-contato-salvo p {
+            font-size: 14px;
+            font-weight: 600;
+            color: #64748b;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .formulario-contato {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+
+        .input-telefone {
+            background-color: #ffffff;
+            border: 2px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            flex-grow: 1;
+            color: #1e293b;
+        }
+
+        .btn-salvar {
+            background-color: #2563eb;
+            color: #ffffff;
+            font-weight: bold;
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-salvar:hover {
+            background-color: #1d4ed8;
+        }
+
+        .btn-ligar-familiar {
+            background-color: #16a34a;
+            color: #ffffff;
+            padding: 16px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 16px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: background-color 0.2s;
+        }
+
+        .btn-ligar-familiar:hover {
+            background-color: #15803d;
+        }
+
+        .modal-rodape {
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn-fechar {
+            background-color: #cbd5e1;
+            color: #1e293b;
+            border: none;
+            font-weight: bold;
+            padding: 12px 24px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-fechar:hover {
+            background-color: #94a3b8;
+        }
+
+        /* Alto Contraste (Acessibilidade) */
+        .high-contrast {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+        }
+
+        .high-contrast .cabecalho {
+            background-color: #000000 !important;
+            border-bottom: 3px solid #ffffff !important;
+        }
+
+        .high-contrast .cabecalho h1,
+        .high-contrast .cabecalho p {
+            color: #ffff00 !important;
+        }
+
+        .high-contrast .intro-box,
+        .high-contrast .cartao-dica,
+        .high-contrast .secao-checklist,
+        .high-contrast .area-contato-salvo,
+        .high-contrast .modal-conteudo,
+        .high-contrast .caixa-acao,
+        .high-contrast .rodape {
+            background-color: #121212 !important;
+            color: #ffffff !important;
+            border: 2px solid #ffffff !important;
+        }
+
+        .high-contrast .intro-box h2,
+        .high-contrast .cartao-dica h3,
+        .high-contrast .secao-checklist h3,
+        .high-contrast .secao-checklist p,
+        .high-contrast .modal-titulo,
+        .high-contrast .modal-subtitulo,
+        .high-contrast .area-contato-salvo p {
+            color: #ffff00 !important;
+        }
+
+        .high-contrast button, 
+        .high-contrast a,
+        .high-contrast input {
+            border: 2px solid #ffff00 !important;
+        }
+
+        .high-contrast .btn-emergencia {
+            background-color: #ff0000 !important;
+            color: #ffffff !important;
+            border: 3px solid #ffffff !important;
+            animation: none !important;
+        }
